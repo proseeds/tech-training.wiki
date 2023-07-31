@@ -34,6 +34,15 @@
     - https://dotinstall.com/lessons/basic_golang_v2
     - https://dotinstall.com/lessons/basic_golang
 
+## Rect
+
+- 公式Get Started
+    - https://react.dev/learn
+
+- Progate
+    - https://prog-8.com/courses/react
+
+
 ## Vim
 
 - ドットインストール
